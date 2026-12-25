@@ -6,6 +6,7 @@
     import MyPicture2 from './MyPicture2.svelte';
 	import LevisIllusio from './Games/LevisIllusio.svelte';
     import EitG from './Games/EitG.svelte';
+    import Documentary from './Documentary/documentary.svelte';
 </script>
 
 <style>
@@ -40,6 +41,8 @@
 <LevisIllusio />
 
 <EitG />
+
+<Documentary />
 
 <Film />
 
