@@ -55,6 +55,16 @@ This was a short film I scored for a friend in Massart! One of my first forays i
 Premiered in theaters November 2026, not yet released to streaming. <br>
 </h3>
 
+<h2>The Wild Robot (Rescore)</h2>
+    <iframe width="40%" height="400px"
+        src="https://www.youtube.com/embed/cWEicY42tag"
+        title="The Wild Robot Rescore">
+    </iframe>
+<h3>Written and recorded Fall 2026 as part of my studies in the Berklee College of Music Film Scoring program.
+
+
+</h3>
+
 <h2>She Walked Away</h2>
 
     <iframe
